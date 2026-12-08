@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f5ef">
+<title>Undangan Pernikahan Sahal & Sulfa</title>
+<style>
+:root{--gold:#b89558;--ink:#39352f;--cream:#fbf8f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+section{min-height:100svh;padding:70px 22px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+section:before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,149,88,.45);pointer-events:none}
+.inner{width:min(680px,100%);position:relative;z-index:1}.eyebrow{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1,h2{font-weight:400;margin:15px 0;color:#6e5838}h1{font-size:clamp(42px,10vw,76px);line-height:1.05}h2{font-size:clamp(30px,7vw,46px)}
+p{line-height:1.8;font-size:16px}.gold{color:var(--gold)}.names{font-size:clamp(38px,9vw,62px);font-style:italic}
+.btn{display:inline-block;background:var(--gold);color:white;text-decoration:none;border:0;border-radius:30px;padding:14px 27px;margin:10px 5px;font:13px Arial,sans-serif;letter-spacing:1px;cursor:pointer}
+.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.cover{background:linear-gradient(145deg,#fffdf9,#eee5d6)}.cover .inner{padding:45px 15px}
+.flower{font-size:34px;color:#c6ad80;margin:15px}
+.panel{background:rgba(255,255,255,.78);padding:28px 22px;border:1px solid #e6d8bd;border-radius:4px;margin:15px 0}
+.date{font-size:22px;color:#80673f;letter-spacing:2px}.line{width:75px;height:1px;background:var(--gold);margin:24px auto}
+.info-grid{display:grid;grid-template-columns:1fr;gap:14px}.couple-photo{width:min(390px,90%);aspect-ratio:4/5;object-fit:cover;object-position:center 35%;border:5px solid #fff;outline:1px solid #d4b77e;border-radius:48% 48% 8px 8px;box-shadow:0 8px 28px #5b472322}.count{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
+.count div{background:white;border:1px solid #e6d8bd;padding:14px 12px;min-width:68px}.count b{display:block;font-size:27px;color:#80673f}.count small{font:10px Arial,sans-serif;letter-spacing:1px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{aspect-ratio:4/5;background:linear-gradient(145deg,#eee4d3,#fff);border:1px solid #dfcfb0;display:flex;align-items:center;justify-content:center;color:#967c50;font:12px Arial,sans-serif}
+footer{padding:35px 15px;text-align:center;color:#9b896b;font:12px Arial,sans-serif}
+audio{display:none}.music{position:fixed;right:15px;bottom:15px;z-index:5;background:#fff;border:1px solid #d9c69f;color:#80673f;border-radius:50%;width:46px;height:46px;font-size:18px;box-shadow:0 3px 12px #0002}
+@media(min-width:600px){.info-grid{grid-template-columns:1fr 1fr}.panel{padding:34px}}
+</style>
+</head>
+<body>
+<audio id="music" loop><source src="music.mp3" type="audio/mpeg"></audio>
+<button class="music" id="musicBtn" aria-label="Putar musik">♫</button>
+
+<section class="cover" id="cover"><div class="inner">
+<div class="flower">❀ ❧ ❀</div>
+<div class="eyebrow">The Wedding Of</div>
+<img class="couple-photo" src="foto-pengantin.png" alt="Foto Sahal dan Sulfa">
+<h1 class="names">Sahal <span class="gold">&</span> Sulfa</h1>
+<div class="line"></div>
+<p>Kepada Yth.<br><b id="guest">Tamu Undangan</b></p>
+<p>Dengan penuh rasa syukur, kami mengundang Anda untuk hadir dan memberikan doa restu pada pernikahan kami.</p>
+<a class="btn" href="#opening" id="openInvite">BUKA UNDANGAN</a>
+<div class="flower">❀</div>
+</div></section>
+
+<section id="opening"><div class="inner">
+<div class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</div>
+<h2>Dengan Memohon Rahmat & Ridha Allah SWT</h2>
+<p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</p>
+<div class="line"></div>
+<p class="gold">Mempelai yang berbahagia</p>
+<h2 class="names">Sahal <span class="gold">&</span> Sulfa</h2>
+</div></section>
+
+<section><div class="inner">
+<div class="eyebrow">Kedua Mempelai</div>
+<img class="couple-photo" src="foto-pengantin.png" alt="Foto Sahal dan Sulfa">
+<div class="panel"><h2 class="names">Sahal Mahfudin</h2><p>Putra kedua dari<br><b>Bapak Salafudin</b> & <b>Ibu Erowati</b></p></div>
+<div class="flower">❀</div>
+<div class="panel"><h2 class="names">Sulfa Arosida</h2><p>Putri ketiga dari<br><b>Bapak Subandi</b> & <b>Ibu Rohyatun</b></p></div>
+</div></section>
+
+<section id="event"><div class="inner">
+<div class="eyebrow">Save The Date</div><h2>Informasi Acara</h2>
+<div class="panel">
+<p class="gold">AKAD NIKAH & RESEPSI</p>
+<div class="date">Rabu, 06 Januari 2027</div>
+<div class="line"></div>
+<p><b>09.00 – 12.00 WIB</b></p>
+<p>Widuri RT 02/RW 05</p>
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9GSoKLGpMdiHpQieA?g_st=ac">BUKA GOOGLE MAPS</a>
+</div>
+<p>Merupakan kebahagiaan bagi kami apabila Anda berkenan hadir.</p>
+</div></section>
+
+<section><div class="inner">
+<div class="eyebrow">Counting The Days</div><h2>Menuju Hari Bahagia</h2>
+<div class="count"><div><b id="days">0</b><small>HARI</small></div><div><b id="hours">0</b><small>JAM</small></div><div><b id="minutes">0</b><small>MENIT</small></div><div><b id="seconds">0</b><small>DETIK</small></div></div>
+<p id="countMessage">Kami menantikan kehadiran Anda.</p>
+</div></section>
+
+<section id="gallery"><div class="inner">
+<div class="eyebrow">Our Moments</div><h2>Galeri</h2>
+<p>Kenangan indah menuju hari bahagia kami.</p>
+<div class="gallery">
+<div class="photo">Ganti dengan foto 1</div><div class="photo">Ganti dengan foto 2</div>
+<div class="photo">Ganti dengan foto 3</div><div class="photo">Ganti dengan foto 4</div>
+</div>
+<p style="font-size:12px">Untuk memasang foto, ganti setiap kotak galeri dengan tag gambar pada panduan file.</p>
+</div></section>
+
+<section id="rsvp"><div class="inner">
+<div class="eyebrow">RSVP</div><h2>Konfirmasi Kehadiran</h2>
+<div class="panel">
+<p>Silakan konfirmasi kehadiran melalui WhatsApp.</p>
+<a class="btn" id="rsvpBtn" target="_blank" rel="noopener">KONFIRMASI VIA WHATSAPP</a>
+</div>
+</div></section>
+
+<section><div class="inner">
+<div class="eyebrow">Wedding Gift</div><h2>Tanda Kasih</h2>
+<p>Doa restu Anda merupakan hadiah terindah bagi kami. Namun apabila ingin memberikan tanda kasih, dapat melalui:</p>
+<div class="panel"><h2>DANA</h2><p class="date">083119370929</p><p>a.n. Sahal Mahfudin</p><button class="btn outline" onclick="copyDana()">SALIN NOMOR DANA</button></div>
+<p id="copyMessage"></p>
+</div></section>
+
+<section><div class="inner">
+<div class="flower">❀ ❧ ❀</div><div class="eyebrow">Terima Kasih</div>
+<h2>Merupakan suatu kehormatan bagi kami</h2>
+<p>Atas kehadiran dan doa restu Bapak/Ibu/Saudara/i, kami mengucapkan terima kasih.</p>
+<h2 class="names">Sahal <span class="gold">&</span> Sulfa</h2>
+<p>Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+</div></section>
+<footer>Undangan Pernikahan Sahal & Sulfa · 2028</footer>
+
+<script>
+const params=new URLSearchParams(location.search);
+document.getElementById('guest').textContent=params.get('to')||'Tamu Undangan';
+const wa='6283119370929';
+document.getElementById('rsvpBtn').href='https://wa.me/'+wa+'?text='+encodeURIComponent('Assalamu’alaikum, saya ingin konfirmasi kehadiran pada pernikahan Sahal & Sulfa.');
+const music=document.getElementById('music'), musicBtn=document.getElementById('musicBtn');
+function toggleMusic(){if(music.paused){music.play().then(()=>musicBtn.textContent='Ⅱ').catch(()=>alert('Tambahkan file music.mp3 ke folder undangan terlebih dahulu.'));}else{music.pause();musicBtn.textContent='♫';}}
+musicBtn.addEventListener('click',toggleMusic);
+document.getElementById('openInvite').addEventListener('click',()=>{music.play().then(()=>musicBtn.textContent='Ⅱ').catch(()=>{});});
+function copyDana(){navigator.clipboard.writeText('083119370929').then(()=>document.getElementById('copyMessage').textContent='Nomor DANA berhasil disalin.').catch(()=>document.getElementById('copyMessage').textContent='Silakan salin nomor: 083119370929');}
+const target=new Date('2027-01-06T09:00:00+07:00').getTime();
+function updateCountdown(){let diff=target-Date.now();if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='0');document.getElementById('countMessage').textContent='Hari bahagia telah tiba. Terima kasih atas doa Anda.';return;}
+const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('minutes').textContent=m;document.getElementById('seconds').textContent=s;}
+updateCountdown();setInterval(updateCountdown,1000);
+</script>
+</body></html>
