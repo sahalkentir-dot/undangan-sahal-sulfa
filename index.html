@@ -21,7 +21,7 @@ p{line-height:1.8;font-size:16px}.gold{color:var(--gold)}.names{font-size:clamp(
 .date{font-size:22px;color:#80673f;letter-spacing:2px}.line{width:75px;height:1px;background:var(--gold);margin:24px auto}
 .info-grid{display:grid;grid-template-columns:1fr;gap:14px}.couple-photo{width:(100px,10%);object-fit:contain;
 object-position:center;
-width: 33%;
+width: 36%;
 max-width: 280px;
 height: auto;                                                                       
 display: block;
@@ -32,53 +32,44 @@ footer{padding:35px 15px;text-align:center;color:#9b896b;font:12px Arial,sans-se
 audio{display:none}.music{position:fixed;right:15px;bottom:15px;z-index:5;background:#fff;border:1px solid #d9c69f;color:#80673f;border-radius:50%;width:46px;height:46px;font-size:18px;box-shadow:0 3px 12px #0002}
 @media(min-width:600px){.info-grid{grid-template-columns:1fr 1fr}.panel{padding:34px}}
 
+/* ORNAMEN BUNGA EMAS */
+
 .cover {
     position: relative;
     overflow: hidden;
-    border: 1px solid #d6b66f;
-.cover::before {
-    content: "❀\A❧  ✿\A  ❀";
-    white-space: pre;
-    position: absolute;
-    top: 5px;
-    left: 5px;
-    font-family: serif;
-    font-size: clamp(35px, 9vw, 65px);
-    line-height: 0.9;
-    color: #c49a42;
-    opacity: 0.8;
-    pointer-events: none;
-    z-index: 0;
-
-
-.cover::after {
-    content: "✿\A  ❧  ❀\A✿";
-    white-space: pre;
-    position: absolute;
-    bottom: 5px;
-    right: 5px;
-    font-family: serif;
-    font-size: clamp(35px, 9vw, 65px);
-    line-height: 0.9;
-    color: #c49a42;
-    opacity: 0.8;
-    text-align: right;
-    pointer-events: none;
-    z-index: 0;
 }
 
+.cover::before,
+.cover::after {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    color: #c49a42;
+    opacity: 0.85;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1.2;
+}
+
+.cover::before {
+    content: "❀  ❧";
+    top: 12px;
+    left: 8px;
+    text-align: left;
+}
+
+.cover::after {
+    content: "❧  ❀";
+    bottom: 12px;
+    right: 8px;
+    text-align: right;
+}
 
 .cover .inner {
     position: relative;
     z-index: 1;
 }
 
-.cover {
-    box-shadow: inset 0 0 0 5px rgba(196,154,66,0.08);
-}
-.cover .eyebrow {
-    color: #b18a3d;
-}
 </style>
 </head>
 <body>
